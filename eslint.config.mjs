@@ -25,6 +25,9 @@ const eslintConfig = defineConfig([
     // scripts/fetch-glassgrid.mjs: minified third-party output, gitignored.
     "public/glassgrid/**",
     ".glassgrid-cache/**",
+    // The block roguelike playtest build served at /play: minified Vite
+    // output copied from the game's own repo, which lints its source there.
+    "public/games/**",
   ]),
   {
     files: ["__tests__/**/*.ts", "__tests__/**/*.tsx"],
